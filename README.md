@@ -1,111 +1,37 @@
-# You're early. Have a seat.
+# Hi, I'm Mayank
 
-This profile is a coding interview. Nobody is watching, and you can leave whenever you like.
+I build AI that people talk to. I'm CTO at [Tough Tongue AI](https://www.toughtongueai.com), where our voice and video agents qualify leads, demo products, answer support calls and interview candidates. They also train the people who do those jobs.
 
-**You have a list of meetings, each with a start and an end time. How many rooms do you need?**
+### What I work on
+
+**Real-time voice agents.** They listen, speak, and use a browser or a code editor in the middle of a conversation. TypeScript and Python.
+
+**Codebases that survive coding agents.** Agents write a lot of my code. What keeps it healthy is clear layers, small functions, and hard limits on what an agent may do alone. [These are the rules I give them](https://gist.github.com/096ae4545f89806038e0c331627164aa), as a template you can copy.
+
+**Things at home.** A few servers, and ESP32 gadgets written in Rust. I [blog](https://alice-bob.tech) about what breaks.
+
+### Preparing for a coding interview?
+
+Solving the problem is half of it. The other half is explaining your thinking while someone asks questions. Practise both, out loud, with an AI interviewer:
+
+- **[Coding](https://app.toughtongueai.com/collections/6aebec6f2e5d38b62da51a9e)**: 14 patterns, 85 problems, and mocks in a live editor with real tests
+- **[Practical coding](https://app.toughtongueai.com/collections/6aebec70f6b34f96bee7ba1d)**: build, debug and extend a codebase, or review an AI agent's code
+- **[System design](https://app.toughtongueai.com/collections/677e38473df2a2a45567fbf4)**: the classic designs, plus AI systems
+- **[AI engineer](https://app.toughtongueai.com/collections/6aebe824f6b34f96bee7b9e5)**: how LLMs work, RAG, evals and agents
+
+**More engineering:** [Forward deployed](https://app.toughtongueai.com/collections/6ae9df2524bf67e8b0108029) · [DevOps and SRE](https://app.toughtongueai.com/collections/6b1390334e1ecf269a05d423) · [Security](https://app.toughtongueai.com/collections/6aec9ed8a39325869be2e7a7) · [Data science](https://app.toughtongueai.com/collections/678fd09fa6b7e9533e32ee01) · [Engineering manager](https://app.toughtongueai.com/collections/6ae6d965622e61dd05f18a61) · [Technical program manager](https://app.toughtongueai.com/collections/6ae62e02622e61dd05f17f88)
 
 <details>
-<summary><b>What would you ask me first?</b></summary>
+<summary><b>Product, business and behavioural interviews</b></summary>
 <br>
 
-Good questions: *Can one meeting start the moment another ends? Is the list sorted? Could it be empty?*
-
-Yes, no, and yes. Asking isn't stalling. It's the first thing I'm listening for.
+[Product manager](https://app.toughtongueai.com/collections/6777ff4b305e81f4d9832fee) · [Product marketing](https://app.toughtongueai.com/collections/6ae66169e530882fff00ad3f) · [BizOps and strategy](https://app.toughtongueai.com/collections/679465729a1f8856f14fe13f) · [Consulting cases](https://app.toughtongueai.com/collections/6a92ab0cc13be34d5b4d9375) · [Investment banking](https://app.toughtongueai.com/collections/6ae562eba813091933090035) · [Estimation](https://app.toughtongueai.com/collections/6ae74681e530882fff00e9fa) · [Behavioural stories](https://app.toughtongueai.com/collections/679c6254a2e8b61e2103254e)
 
 </details>
 
-<details>
-<summary><b>Give me the simple answer</b></summary>
-<br>
+### Build your own voice agent
 
-Each time a meeting starts, count how many are running. The biggest count is your answer. With *n* meetings that takes about *n²* steps.
+- [**toughtongue-skills**](https://github.com/tough-tongue/toughtongue-skills) lets your coding agent create and improve voice agents.
+- [**voice-ai-quickstart**](https://github.com/tough-tongue/voice-ai-quickstart) has starter apps, and a [live demo](https://ttai-marketing-agent-demo.vercel.app/) where the agent drives the page.
 
-Say this one out loud, even if you know a better one. Skip it and you sound like you memorised the next part.
-
-</details>
-
-<details>
-<summary><b>Now make it faster</b></summary>
-<br>
-
-You don't need to know *which* meeting ended. Only that one did.
-
-```python
-def rooms_needed(meetings):
-    starts = sorted(start for start, _ in meetings)
-    ends = sorted(end for _, end in meetings)
-    rooms = freed = 0
-    for start in starts:
-        if ends[freed] <= start:
-            freed += 1      # someone just left: take their room
-        else:
-            rooms += 1      # everyone is still talking: open a new one
-    return rooms
-```
-
-Sorting is the slow part, so it's *n log n*.
-
-</details>
-
-<details>
-<summary><b>One more thing. Which room does each meeting go in?</b></summary>
-<br>
-
-That trick just stopped working. There's always one more thing.
-
-[Answer this one out loud →](https://app.toughtongueai.com/run/6aebeb6d2e5d38b62da51a78)
-
-</details>
-
-### How did that feel?
-
-Easy, probably. You were reading. Now try it with someone asking "why?" while you type.
-
-**[Find your level](https://app.toughtongueai.com/run/6aebeb5f2e5d38b62da51a72)** &nbsp;·&nbsp; **[Learn the 14 patterns](https://app.toughtongueai.com/collections/6aebec6f2e5d38b62da51a9e)** &nbsp;·&nbsp; **[Face the interviewer](https://app.toughtongueai.com/run/6aebeb65f6b34f96bee7b9f0)**
-
----
-
-### Do you have any questions for me?
-
-<details>
-<summary><b>Who are you?</b></summary>
-<br>
-
-Mayank. I build the interviewer. I'm CTO at [Tough Tongue AI](https://www.toughtongueai.com), where our voice agents also call leads, demo products, screen candidates and train sales teams.
-
-</details>
-
-<details>
-<summary><b>What's your team like?</b></summary>
-<br>
-
-Some people, and a lot of coding agents. The agents write fast, sound certain, and aren't allowed to merge. These are [their house rules](https://gist.github.com/096ae4545f89806038e0c331627164aa).
-
-</details>
-
-<details>
-<summary><b>Can I see some code?</b></summary>
-<br>
-
-- [toughtongue-skills](https://github.com/tough-tongue/toughtongue-skills) teaches your coding agent to build voice agents.
-- [voice-ai-quickstart](https://github.com/tough-tongue/voice-ai-quickstart) has starter apps, and a [demo](https://ttai-marketing-agent-demo.vercel.app/) where the agent drives the page.
-
-Most of the rest is private.
-
-</details>
-
-<details>
-<summary><b>What do you do when you're not working?</b></summary>
-<br>
-
-Run servers at home that nobody asked for, write Rust for very small screens, and [blog about it](https://alice-bob.tech).
-
-</details>
-
-<details>
-<summary><b>When will I hear back?</b></summary>
-<br>
-
-Faster than from most companies: [dsculptor@altmails.com](mailto:dsculptor@altmails.com).
-
-</details>
+[LinkedIn](https://www.linkedin.com/in/mraj-dsculptor/) · [Blog](https://alice-bob.tech) · [Email](mailto:dsculptor@altmails.com)

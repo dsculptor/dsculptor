@@ -1,14 +1,24 @@
-# Hi, I'm Mayank
+# Mayank Raj
 
-I build AI that people talk to. I'm CTO at [Tough Tongue AI](https://www.toughtongueai.com), where our voice and video agents qualify leads, demo products, answer support calls and interview candidates. They also train the people who do those jobs.
+I build voice AI and ship it. I'm CTO at [Tough Tongue AI](https://www.toughtongueai.com), where our agents make sales calls, demo products, interview candidates and coach teams.
 
-### What I work on
+### What my team and I have shipped
 
-**Real-time voice agents.** They listen, speak, and use a browser or a code editor in the middle of a conversation. TypeScript and Python.
+- **Agents that do a job on a live call.** They work by phone, Google Meet and Zoom, with slides and a browser, in languages including Hindi and Tamil.
+- **A coding interviewer.** It talks with you while you type, runs your code against real tests, and asks about the choices you made. [Try it](https://app.toughtongueai.com/collections/6aebec6f2e5d38b62da51a9e)
+- **Voice agents your coding agent can build.** A public MCP server, with [skills](https://github.com/tough-tongue/toughtongue-skills) for Claude Code, Codex and Cursor.
+- **An agent that drives the page.** Ask it about a property and it takes you there. [Open the demo](https://ttai-marketing-agent-demo.vercel.app/), or [copy the code](https://github.com/tough-tongue/voice-ai-quickstart).
 
-**Codebases that survive coding agents.** Agents write a lot of my code. What keeps it healthy is clear layers, small functions, and hard limits on what an agent may do alone. [These are the rules I give them](https://gist.github.com/096ae4545f89806038e0c331627164aa), as a template you can copy.
+### How I run engineering
 
-**Things at home.** A few servers, and ESP32 gadgets written in Rust. I [blog](https://alice-bob.tech) about what breaks.
+1. **Every module has one public interface.** Nobody goes around it. That is what lets many agents and people work on one codebase.
+2. **Agents write. A person answers for it.** Nothing merges until someone has read it.
+3. **Build the plain thing first.** Caches, guards and clever parts come after a measured need.
+4. **Fail loudly.** A silent fallback is an outage you haven't noticed yet.
+
+The rest is in [the rules I give my coding agents](https://gist.github.com/096ae4545f89806038e0c331627164aa). Copy them.
+
+**Day to day:** TypeScript, Python and Rust. Next.js, FastAPI and LiveKit. Servers at home, because I like knowing how things run.
 
 ### Preparing for a coding interview?
 
@@ -29,9 +39,4 @@ Solving the problem is half of it. The other half is explaining your thinking wh
 
 </details>
 
-### Build your own voice agent
-
-- [**toughtongue-skills**](https://github.com/tough-tongue/toughtongue-skills) lets your coding agent create and improve voice agents.
-- [**voice-ai-quickstart**](https://github.com/tough-tongue/voice-ai-quickstart) has starter apps, and a [live demo](https://ttai-marketing-agent-demo.vercel.app/) where the agent drives the page.
-
-[LinkedIn](https://www.linkedin.com/in/mraj-dsculptor/) · [Blog](https://alice-bob.tech) · [Email](mailto:dsculptor@altmails.com)
+[LinkedIn](https://www.linkedin.com/in/mraj-dsculptor/) · [Email](mailto:dsculptor@altmails.com)
